@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CineFlow Creator Registration</title>
+</head>
+<body>
+
+    <header>
+        <h1>Join the CineFlow Creator Program</h1>
+    </header>
+
+    <main>
+        <section id="promo">
+            <h2>Welcome Video</h2>
+            </section>
+
+        <section id="registration">
+            <form action="/submit-registration" method="POST" enctype="multipart/form-data">
+                
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for ="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                    <label for="confirm-password">Confirm Password:</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required>
+                    <label for ="DOB">Date of Birth(must be 18+ years old):</label>
+                    <input type="date" id="DOB" name="DOB" required>
+                    <label for="Expected-weekly Uploaded Volume">Expected Weekly Hours(0 TO 10 Videos):</label>
+                    <input type="number" id="Expected-weekly Uploaded Volume" name="Expected-weekly Uploaded Volume" min="0" max="10" required>
+                    <label for="profile-picture">Profile Picture(accept only .jpg, .png files):</label>
+                    <input type="file" id="profile-picture" name="profile-picture" accept=".jpg,.png" required>
+                    <input type="checkbox" id="terms" name="Content Genres" required>
+                    <label for="terms">I agree to the terms and conditions</label>
+                    <label for="Placeholders">Content Placeholders: amanigodswill@gmail.com</label>
+                    <label for="Username">Username(there must be no spaces):</label>
+                    <input type="text" id="username" name="username" required>
+                    <video>
+                        <source src ="welcome-video.mp4" type="video/mp4">
+                        </video>
+                        <audio>
+                            <source src="welcome-audio.mp3" type="audio/mpeg">
+                            </audio>
+                            
+
+                    </fieldset>
+
+                <fieldset>
+                    <legend>Channel Details</legend>
+                    
+                    </fieldset>
+
+                <div class="form-actions">
+                    <button type="submit">Register Account</button>
+                    <button type="reset">Clear Form</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
